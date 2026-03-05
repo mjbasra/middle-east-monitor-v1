@@ -1,4 +1,5 @@
 import { useState, useEffect, useCallback, useRef } from "react";
+import { SpeedInsights } from '@vercel/speed-insights/react';
 
 /* ═══════════════════════════════════════════════════════
    LOGO — Middle East silhouette (transparent PNG)
@@ -292,6 +293,7 @@ export default function App() {
       </footer>
 
       {showBrief && <ComingSoon dark={dark} lang={lang} t={t} onClose={() => setShowBrief(false)} />}
+      <SpeedInsights />
     </div>
   );
 }
